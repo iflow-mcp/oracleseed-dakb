@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dakb-server"
+name = "iflow-mcp_oracleseed-dakb-server"
 version = "1.2.1"
 description = "Distributed Agent Knowledge Base Server - A shared knowledge system for multi-agent AI collaboration"
 readme = "README.md"
